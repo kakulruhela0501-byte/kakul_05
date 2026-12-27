@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronomy Workshop Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Astronomy Workshop Registration</h1>
+        <p>Register to explore the wonders of the universe!</p>
+
+        <form action="process.php" method="POST" id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" name="name" id="name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" id="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" id="phone" required>
+
+            <label>Age</label>
+            <input type="number" name="age" id="age" min="10" max="100" required>
+
+            <label>Select Workshop</label>
+            <select name="workshop" id="workshop" required>
+                <option value="">-- Select Workshop --</option>
+                <option value="Introduction to Astronomy">Introduction to Astronomy</option>
+                <option value="Solar System Exploration">Solar System Exploration</option>
+                <option value="Astrophotography">Astrophotography</option>
+                <option value="Black Holes and Galaxies">Black Holes and Galaxies</option>
+            </select>
+
+            <label>Experience Level</label>
+            <select name="level" required>
+                <option value="">-- Select Level --</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <label>Preferred Date</label>
+            <input type="date" name="date" required>
+
+            <label>Why do you want to attend?</label>
+            <textarea name="reason" rows="4" required></textarea>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
