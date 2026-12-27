@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FitLife Fitness and Nutrition Consultancy">
+<title>Consultation | FitLife</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="index.html">FIT<span>LIFE.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+<nav id="mainNav"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="consultation.html" class="active">Consultation</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<section class="page-banner"><span class="eyebrow">TAKE THE FIRST STEP</span><h1>Book a Consultation</h1><p>Tell us about yourself and your fitness goals.</p></section>
+<section class="section form-section">
+<form id="fitnessForm" action="process.php" method="POST">
+<div class="form-grid">
+<label>Full Name<input type="text" name="name" placeholder="Enter your name" required></label>
+<label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+<label>Phone Number<input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+<label>Age<input type="number" name="age" min="16" max="100" placeholder="Your age" required></label>
+<label>Gender<select name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></label>
+<label>Fitness Goal<select name="goal" required><option value="">Choose your goal</option><option>Weight Loss</option><option>Muscle Building</option><option>General Fitness</option><option>Improved Nutrition</option><option>Weight Gain</option></select></label>
+<label>Current Weight (kg)<input type="number" name="weight" min="20" max="300" step="0.1" required></label>
+<label>Height (cm)<input type="number" name="height" min="80" max="250" required></label>
+<label class="full">Preferred Consultation Date<input type="date" name="date" id="consultDate" required></label>
+<label class="full">Additional Requirements<textarea name="requirements" rows="4" placeholder="Tell us about your fitness needs..."></textarea></label>
+</div>
+<label class="consent"><input type="checkbox" name="consent" value="Yes" required> I confirm that the information provided is correct.</label>
+<button class="btn" type="submit">Submit Registration</button>
+<p id="formMessage" class="form-message" aria-live="polite"></p>
+</form></section>
+</main>
+<footer class="footer">
+<h2>FIT<span>LIFE.</span></h2>
+<p>Your health. Your journey. Your future.</p>
+<p>© 2026 FitLife Fitness & Nutrition Consultancy</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

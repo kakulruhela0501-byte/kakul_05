@@ -1,0 +1,51 @@
+cat > index.html <<'EOF'
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitLife Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>FITLIFE</h1>
+    <h2>Fitness Consultation Registration</h2>
+
+    <form action="process.php" method="POST" id="regForm">
+
+        <label>Full Name</label>
+        <input type="text" name="name" id="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" id="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" id="phone" required>
+
+        <label>Age</label>
+        <input type="number" name="age" id="age" required>
+
+        <label>Fitness Goal</label>
+        <select name="goal" required>
+            <option value="">Select Goal</option>
+            <option>Weight Loss</option>
+            <option>Muscle Gain</option>
+            <option>General Fitness</option>
+            <option>Nutrition Guidance</option>
+        </select>
+
+        <label>Preferred Consultation Date</label>
+        <input type="date" name="date" required>
+
+        <label>Additional Details</label>
+        <textarea name="details" rows="4"></textarea>
+
+        <button type="submit">Register Now</button>
+    </form>
+</div>
+
+</body>
+</html>
+EOF
